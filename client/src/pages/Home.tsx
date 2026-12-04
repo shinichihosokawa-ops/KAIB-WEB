@@ -158,6 +158,16 @@ export default function Home() {
                 <dd className="text-foreground">{language === 'en' ? 'Takeshi Izuka, Shinichi Hosokawa' : '猪塚武、細川慎一'}</dd>
               </div>
               <div className="flex gap-2">
+                <dt className="text-muted-foreground min-w-[100px]">{language === 'en' ? 'Auditor' : '監事'}</dt>
+                <dd className="text-foreground">
+                  {language === 'en' ? 'Toshinori Yagi (Attorney, ' : '八木俊則（'}
+                  <a href="https://www.aomi-law.com/" target="_blank" rel="noopener noreferrer" className="text-primary hover:underline">
+                    {language === 'en' ? 'Aomi Law Office' : '碧海総合法律事務所'}
+                  </a>
+                  {language === 'en' ? ')' : ' 弁護士）'}
+                </dd>
+              </div>
+              <div className="flex gap-2">
                 <dt className="text-muted-foreground min-w-[100px]">{language === 'en' ? 'Address' : '住所'}</dt>
                 <dd className="text-foreground">{language === 'en' ? '1615 Kamimae, Sangawa-cho, Sanuki City, Kagawa 769-2323, Japan' : '〒769-2323 香川県さぬき市寒川町神前1615'}</dd>
               </div>
