@@ -46,28 +46,28 @@ export default function Navigation({ activePage = "home" }: NavigationProps) {
   return (
     <nav className="sticky top-0 z-50 bg-white border-b border-border shadow-sm">
       <div className="container flex items-center justify-between h-16">
-        <div className="flex items-center gap-3">
+        <div className="flex items-center gap-3 shrink-0">
           {logoHref ? <a href={logoHref}>{logoImg}</a> : logoImg}
         </div>
 
         {/* Desktop menu */}
-        <div className="hidden md:flex items-center gap-8">
+        <div className="hidden xl:flex items-center gap-5 2xl:gap-7">
           {navLinks.map((link) => (
             <a
               key={link.label}
               href={link.href}
               {...(link.external ? { target: "_blank", rel: "noopener noreferrer" } : {})}
-              className={`text-sm transition flex items-center gap-1 ${
+              className={`whitespace-nowrap text-[13px] 2xl:text-sm transition flex items-center gap-1 ${
                 link.active ? "text-primary font-semibold" : "text-foreground hover:text-primary"
               }`}
             >
               {link.label}
             </a>
           ))}
-          <div className="flex items-center gap-2 ml-4 pl-4 border-l border-border">
+          <div className="flex items-center gap-1.5 ml-2 pl-4 border-l border-border shrink-0">
             <a
               href={jaPath}
-              className={`px-2 py-1 text-sm font-medium rounded transition ${
+              className={`whitespace-nowrap px-2 py-1 text-[13px] 2xl:text-sm font-medium rounded transition ${
                 language === "ja" ? "bg-primary text-white" : "text-foreground hover:bg-secondary/20"
               }`}
             >
@@ -75,7 +75,7 @@ export default function Navigation({ activePage = "home" }: NavigationProps) {
             </a>
             <a
               href={enPath}
-              className={`px-2 py-1 text-sm font-medium rounded transition ${
+              className={`whitespace-nowrap px-2 py-1 text-[13px] 2xl:text-sm font-medium rounded transition ${
                 language === "en" ? "bg-primary text-white" : "text-foreground hover:bg-secondary/20"
               }`}
             >
@@ -86,7 +86,7 @@ export default function Navigation({ activePage = "home" }: NavigationProps) {
 
         {/* Mobile hamburger button */}
         <button
-          className="md:hidden p-2 text-foreground hover:text-primary transition"
+          className="xl:hidden p-2 text-foreground hover:text-primary transition"
           onClick={() => setMenuOpen(!menuOpen)}
           aria-label="Toggle menu"
         >
@@ -96,7 +96,7 @@ export default function Navigation({ activePage = "home" }: NavigationProps) {
 
       {/* Mobile menu */}
       {menuOpen && (
-        <div className="md:hidden bg-white border-t border-border shadow-lg">
+        <div className="xl:hidden bg-white border-t border-border shadow-lg">
           <div className="container py-4 flex flex-col gap-4">
             {navLinks.map((link) => (
               <a
