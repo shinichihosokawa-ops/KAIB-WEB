@@ -883,6 +883,7 @@ const SCHEDULE: ScheduleItem[] = [
       ],
     },
     map: "https://www.google.com/maps/search/?api=1&query=%E3%81%95%E3%81%AC%E3%81%8D%E3%83%94%E3%82%A2%E3%83%A9%E3%83%BC%E3%83%8B%E3%83%B3%E3%82%B0%E3%83%8F%E3%83%96",
+    register: "https://kaib202701.peatix.com/",
     type: "monthly",
   },
   {
